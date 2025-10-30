@@ -97,13 +97,16 @@
 | abstraction | Hiding the inner workings of code so users only interact with what they need. | (Concept — not specific code) |  |  |
 | override | Changing how a built-in or inherited function behaves. | `@override` |  |  |
 | void | A function that does not return a value. | `void printMessage() {}` |  |  |
-
-
-
-
-
-
-
+| scanner | creates a scanner object to take inputs from user | scanner in = new scanner(system.in; |  |  |
+| import scanner | gives access to scanner class, required at top | import java.util.scanner; |  |  |
+| print line statement | prints whats in the parenthesis, adds line after | system.out.println(" "); |  |  |
+| print statement | prints the content in the parenthesis | system.out.print(" "); |  |  |
+| input nextline | reads in a string from the user | input.nextline(); |  |  |
+| input nextint | reads in an int from the user | input.nextint(); |  |  |
+| input nextdouble | reads in a double (decimal) from the user | input.nextdouble(); |  |  |
+| input nextboolean | reads in a boolean (true/flase) from the user | input.nextboolean(); |  |  |
+| arithmetic operators | -      *      /      % (modulus, returns the reminder from dividing) |  |  |  |
+| compound operators (applies the result to the variable) | +=      -=      *=      /=      %=      ++ (adds 1) |
 
 
 

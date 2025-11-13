@@ -107,7 +107,8 @@
 | input nextboolean | reads in a boolean (true/flase) from the user | input.nextboolean(); |  |  |
 | arithmetic operators | -      *      /      % (modulus, returns the reminder from dividing) |  |  |  |
 | compound operators (applies the result to the variable) | +=      -=      *=      /=      %=      ++ (adds 1) |
-
+| Algorithms | Define step by step processes to follow when completing a task or solving a problem | no syntax | Make a grilled cheese | Verify user |
+| Sequencing | Define an order for when steps in an algorithm are completed | Follows 1, 2, 3 | which step comes first in making a grilled cheese | Get bread, add butter, add cheese |
 
 
 
